@@ -1,0 +1,9 @@
+# Core dependencies for Student Placement Prediction Using Machine Learning
+# Pinned to compatible versions tested for local & Streamlit Community Cloud deployment
+pandas>=2.2.0,<3.0.0
+numpy>=1.26.0,<3.0.0
+scikit-learn>=1.4.0,<2.0.0
+streamlit>=1.65.0,<2.0.0
+plotly>=5.20.0,<6.0.0
+requests>=2.31.0,<3.0.0
+openpyxl>=3.1.0,<4.0.0

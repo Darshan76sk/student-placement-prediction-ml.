@@ -1,0 +1,25 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit local secrets or cache
+.streamlit/secrets.toml
+
+# User-uploaded or private datasets (keep synthetic demo CSV & fictional sample Excel template tracked)
+data/*.csv
+!data/synthetic_demo_placement.csv
+data/*.xlsx
+!data/sample_bulk_students_template.xlsx
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
